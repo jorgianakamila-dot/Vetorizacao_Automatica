@@ -1,0 +1,7 @@
+streamlit==1.33.0
+pandas
+Pillow
+numpy==1.26.4
+streamlit-drawable-canvas
+opencv-python==4.9.0.80
+scikit-learn
